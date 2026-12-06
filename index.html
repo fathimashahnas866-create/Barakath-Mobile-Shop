@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#101412" />
+    <meta
+      name="description"
+      content="Find accessories for every device and get trusted mobile repairs at Barakath Mobile Shop."
+    />
+    <title>Barakath Mobile Shop | Accessories, Brands & Repairs</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#home" aria-label="Barakath Mobile Shop home">
+          <span class="brand-mark" aria-hidden="true">B</span>
+          <span class="brand-name">BARAKATH<span>MOBILE SHOP</span></span>
+        </a>
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+          aria-label="Open navigation"
+        >
+          <span></span><span></span>
+        </button>
+        <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+          <a href="#shop">Shop</a><a href="#services">Services</a
+          ><a href="#about">About us</a>
+          <a class="nav-contact" href="#contact"
+            >Get in touch <span aria-hidden="true">↗</span></a
+          >
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="home">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">
+              <span class="status-dot"></span> YOUR LOCAL MOBILE EXPERTS
+            </p>
+            <h1>Good tech.<br /><span>Better connected.</span></h1>
+            <p class="hero-lede">
+              The accessories you need, the brands you trust, and expert repairs
+              when life gets a little rough on your phone.
+            </p>
+            <div class="hero-actions">
+              <a class="button button-gold" href="#shop"
+                >Explore accessories <span aria-hidden="true">↗</span></a
+              ><a class="text-link" href="#services"
+                >See repair services <span aria-hidden="true">→</span></a
+              >
+            </div>
+            <div class="hero-proof">
+              <div class="proof-icon" aria-hidden="true">✦</div>
+              <p>
+                <strong>Here for every device.</strong><br />Friendly service,
+                honest advice.
+              </p>
+            </div>
+          </div>
+          <div
+            class="hero-art"
+            aria-label="Illustration of a smartphone and headphones"
+            role="img"
+          >
+            <div class="art-orbit orbit-one"></div>
+            <div class="art-orbit orbit-two"></div>
+            <div class="hero-phone">
+              <div class="phone-camera"></div>
+              <div class="phone-screen">
+                <span class="screen-time">9:41</span
+                ><span class="screen-sun">☼</span
+                ><span class="screen-caption">Stay<br />connected.</span
+                ><span class="screen-pill"></span>
+              </div>
+            </div>
+            <div class="floating-card card-charge">
+              <span class="float-icon" aria-hidden="true">ϟ</span
+              ><span>Power up<br /><strong>and go</strong></span>
+            </div>
+            <div class="floating-card card-sound">
+              <span class="sound-wave" aria-hidden="true"
+                ><i></i><i></i><i></i><i></i><i></i></span
+              ><span>Made for<br /><strong>your sound</strong></span>
+            </div>
+            <div class="art-caption">
+              THE EVERYDAY<br />UPGRADE <span>01 / 03</span>
+            </div>
+          </div>
+        </div>
+        <div class="container trust-strip">
+          <span>ALL YOUR FAVOURITE BRANDS</span>
+          <div class="brand-list" aria-label="Popular mobile brands">
+            <b>Apple</b><b>Samsung</b><b>Google</b><b>Xiaomi</b><b>OnePlus</b>
+          </div>
+        </div>
+      </section>
+
+      <section class="section shop-section" id="shop">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">A LITTLE SOMETHING FOR YOUR PHONE</p>
+              <h2>Made for your <span>everyday.</span></h2>
+            </div>
+            <a class="text-link desktop-link" href="#contact"
+              >Ask about a product <span aria-hidden="true">↗</span></a
+            >
+          </div>
+          <div
+            class="filters"
+            role="group"
+            aria-label="Filter products by category"
+          >
+            <button
+              class="filter-button active"
+              type="button"
+              data-filter="all"
+              aria-pressed="true"
+            >
+              Everything</button
+            ><button
+              class="filter-button"
+              type="button"
+              data-filter="cases"
+              aria-pressed="false"
+            >
+              Cases</button
+            ><button
+              class="filter-button"
+              type="button"
+              data-filter="power"
+              aria-pressed="false"
+            >
+              Power</button
+            ><button
+              class="filter-button"
+              type="button"
+              data-filter="audio"
+              aria-pressed="false"
+            >
+              Audio</button
+            ><button
+              class="filter-button"
+              type="button"
+              data-filter="essentials"
+              aria-pressed="false"
+            >
+              Essentials
+            </button>
+          </div>
+          <div class="product-grid" id="product-grid" aria-live="polite">
+            <article class="product-card" data-category="cases">
+              <div class="product-art product-case">
+                <span class="product-tag">EVERYDAY PICK</span>
+                <div class="case-shape">
+                  <div class="case-camera"></div>
+                  <span>B</span>
+                </div>
+                <span class="art-label"
+                  >PROTECT YOUR<br />POCKET-SIZED WORLD</span
+                >
+              </div>
+              <div class="product-info">
+                <div>
+                  <h3>Phone cases</h3>
+                  <p>Style that keeps up</p>
+                </div>
+                <span class="product-arrow" aria-hidden="true">↗</span>
+              </div>
+            </article>
+            <article class="product-card" data-category="power">
+              <div class="product-art product-power">
+                <span class="product-tag">READY WHEN YOU ARE</span>
+                <div class="charger-shape"><span>ϟ</span></div>
+                <span class="art-label">A LITTLE EXTRA<br />CHARGE</span>
+              </div>
+              <div class="product-info">
+                <div>
+                  <h3>Chargers & power</h3>
+                  <p>Power for your day</p>
+                </div>
+                <span class="product-arrow" aria-hidden="true">↗</span>
+              </div>
+            </article>
+            <article class="product-card" data-category="audio">
+              <div class="product-art product-audio">
+                <span class="product-tag">FIND YOUR FLOW</span>
+                <div class="earbud earbud-one"></div>
+                <div class="earbud earbud-two"></div>
+                <span class="art-label">YOUR SOUND.<br />YOUR SPACE.</span>
+              </div>
+              <div class="product-info">
+                <div>
+                  <h3>Audio & earbuds</h3>
+                  <p>Take your tunes along</p>
+                </div>
+                <span class="product-arrow" aria-hidden="true">↗</span>
+              </div>
+            </article>
+            <article class="product-card" data-category="essentials">
+              <div class="product-art product-screen">
+                <span class="product-tag">A CLEAR CHOICE</span>
+                <div class="screen-guard"><span>9:41</span></div>
+                <span class="art-label">KEEP IT<br />CRYSTAL CLEAR</span>
+              </div>
+              <div class="product-info">
+                <div>
+                  <h3>Screen protection</h3>
+                  <p>Extra peace of mind</p>
+                </div>
+                <span class="product-arrow" aria-hidden="true">↗</span>
+              </div>
+            </article>
+          </div>
+          <p class="inventory-note">
+            Looking for a specific brand or model?
+            <a href="#contact"
+              >Ask us what’s in store <span aria-hidden="true">→</span></a
+            >
+          </p>
+        </div>
+      </section>
+
+      <section class="repair-section" id="services">
+        <div class="container repair-grid">
+          <div class="repair-visual">
+            <div class="repair-ring"></div>
+            <div class="repair-phone">
+              <span class="crack crack-a"></span
+              ><span class="crack crack-b"></span
+              ><span class="crack crack-c"></span
+              ><span class="repair-camera"></span>
+            </div>
+            <span class="repair-sticker"
+              >FIXED<br />WITH CARE <span>✳</span></span
+            >
+          </div>
+          <div class="repair-copy">
+            <p class="eyebrow">A HELPING HAND FOR YOUR DEVICE</p>
+            <h2>Cracked screen?<br /><span>We can help.</span></h2>
+            <p>
+              From everyday wear to unexpected accidents, our team can take a
+              look and help get your device back to doing what it does best.
+            </p>
+            <ul class="service-list">
+              <li><span>01</span> Screen and display repairs</li>
+              <li><span>02</span> Battery and charging support</li>
+              <li><span>03</span> Friendly device advice</li>
+            </ul>
+            <a class="button button-dark" href="#contact"
+              >Talk to our team <span aria-hidden="true">↗</span></a
+            >
+            <p class="repair-note">
+              Repair options depend on your device and the issue. Visit or get
+              in touch for details.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section values-section" id="about">
+        <div class="container values-grid">
+          <div class="values-intro">
+            <p class="eyebrow">A GOOD SHOPPING EXPERIENCE, TOO</p>
+            <h2>Good people.<br /><span>Good advice.</span></h2>
+          </div>
+          <div class="value-item">
+            <span class="value-number">01</span>
+            <h3>Choice for everyone</h3>
+            <p>We carry accessories for a range of devices and budgets.</p>
+          </div>
+          <div class="value-item">
+            <span class="value-number">02</span>
+            <h3>Advice you can trust</h3>
+            <p>We’ll help you find a good fit for how you use your phone.</p>
+          </div>
+          <div class="value-item">
+            <span class="value-number">03</span>
+            <h3>Here when you need us</h3>
+            <p>From a new case to repair questions, come say hello.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact-section" id="contact">
+        <div class="container contact-inner">
+          <div>
+            <p class="eyebrow">LET’S GET YOU CONNECTED</p>
+            <h2>Need a hand<br />with your phone?</h2>
+          </div>
+          <div class="contact-action">
+            <p>
+              Ask about a product, check repair options, or simply come by.
+              We’re happy to help.
+            </p>
+            <a class="button button-gold" href="#contact" data-contact-link
+              >WhatsApp details coming soon</a
+            >
+            <p class="contact-hint">
+              Set the shop’s WhatsApp number in script.js to enable messaging.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <a class="brand footer-brand" href="#home"
+          ><span class="brand-mark" aria-hidden="true">B</span
+          ><span class="brand-name">BARAKATH<span>MOBILE SHOP</span></span></a
+        >
+        <p>Good tech. Better connected.</p>
+        <span class="copyright"
+          >© <span id="year">2026</span> Barakath Mobile Shop</span
+        >
+      </div>
+    </footer>
+  </body>
+</html>
